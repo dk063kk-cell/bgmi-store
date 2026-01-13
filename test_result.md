@@ -101,3 +101,112 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the RANGA STORE BGMI ID Store website thoroughly. This is a gaming e-commerce website with admin panel and Razorpay payment integration."
+
+frontend:
+  - task: "Homepage Navigation and Content"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/HomePage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test hero section, navigation links, features section, testimonials, stats display, and footer links"
+
+  - task: "Shop Page Functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ShopPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test product display, search functionality, filtering, sorting, and Buy Now navigation"
+
+  - task: "Checkout Page Process"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/CheckoutPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test checkout form, product details display, form validation, and payment integration"
+
+  - task: "Admin Panel Management"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/AdminPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test dashboard stats, product management, add/edit/delete functionality"
+
+  - task: "About Page Content"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/AboutPage.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test page content, value cards, stats section, and CTA buttons"
+
+  - task: "Navigation and Mobile Responsiveness"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Navbar.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test navbar functionality, mobile menu, logo navigation, and responsive design"
+
+backend:
+  - task: "API Endpoints and Database"
+    implemented: true
+    working: "NA"
+    file: "/app/backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test product API, admin API, order creation, and payment verification endpoints"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+  run_ui: true
+
+test_plan:
+  current_focus:
+    - "Homepage Navigation and Content"
+    - "Shop Page Functionality"
+    - "Checkout Page Process"
+    - "Admin Panel Management"
+    - "Navigation and Mobile Responsiveness"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+  - agent: "testing"
+    message: "Starting comprehensive testing of RANGA STORE BGMI ID Store website. Will test all pages, functionality, and integrations systematically."
